@@ -1,0 +1,6 @@
+{
+  "name": "Plataforma para Docentes de Matemáticas",
+  "description": "Una herramienta profesional para profesores de matemáticas para organizar material didáctico por cursos y generar guiones de clase dinámicos con Inteligencia Artificial (Gemini).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
